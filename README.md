@@ -190,5 +190,5 @@ public class Ravi-Paghadiyal {
 <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=gradient&customColorList=6,11,20&section=footer&animation=twinkling" width="100%"/>
 
 **Thanks for visiting my profile! Feel free to explore my repositories ⭐**
-
+<!-- updated -->
 </div>
