@@ -1,194 +1,69 @@
 <div align="center">
 
-<!-- Animated Wave Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=6,11,20&text=Ravi%20Paghadiyal&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Java%20Full%20Stack%20Developer%20%7C%20Backend%20Enthusiast&descAlignY=55&descSize=18" width="100%"/>
-
-<!-- Animated Typing Banner -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=80&lines=Java+Full+Stack+Developer+%F0%9F%92%BB;MCA+Student+%7C+Software+Engineer+Aspirant;Building+Scalable+Apps+with+Spring+Boot+%E2%9A%99%EF%B8%8F;DSA+%2B+Java+%3D+%E2%9D%A4%EF%B8%8F" alt="Typing SVG" />
-</a>
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=Ravi-Paghadiyal&label=Profile%20Views&color=58A6FF&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/Ravi-Paghadiyal?label=Followers&style=for-the-badge&color=blue)
-![Location](https://img.shields.io/badge/Location-Ahmedabad%2C%20India-orange?style=for-the-badge&logo=googlemaps&logoColor=white)
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0d1117,50:1f6feb,100:a371f7&text=Ravi%20Paghadiyal&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Java%20Full%20Stack%20Developer%20%C2%B7%20MCA%20Student&descAlignY=58&descSize=18" width="100%" alt="Ravi Paghadiyal"/>
 
 </div>
 
----
+## 👋 About me
 
-## 🧑‍💻 About Me
+I'm a **Java + Spring Boot backend developer** from Ahmedabad, doing my MCA at Gujarat University.
+I like building the part of an app nobody sees: APIs, auth, databases and the things that keep working under load.
 
-<img align="right" width="320" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java dev illustration" />
+- 🛡️ Built an API gateway with **Redis + Lua rate limiting**
+- 🧩 Solving **DSA in Java** regularly
+- 🔄 Learning **Microservices, Docker, AWS and System Design**
+- 🎯 Open to **internships and SDE / backend roles**
 
-```java
-public class Ravi-Paghadiyal {
+## 🚀 Projects
 
-    private String role = "Java Full Stack Developer";
-    private String status = "MCA Student";
-    private String goal = "Software Engineer Aspirant";
-    private String location = "Ahmedabad, Gujarat, India";
+<table>
+<tr>
+<td width="50%" valign="top">
 
-    public void aboutMe() {
-        System.out.println("Passionate about building scalable web apps");
-        System.out.println("using Java & Spring Boot 🚀");
-        System.out.println("I love solving DSA problems in Java 🧩");
-        System.out.println("Always leveling up my backend skills 📈");
-    }
-}
-```
+### 🛡️ [ShieldGate](https://github.com/Ravi-Paghadiyal/ShieldGate)
+Multi-tenant **API rate-limiter gateway** and reverse proxy. Atomic limits in **Redis via Lua**, routes in PostgreSQL (Prisma), live traffic on a React dashboard over **Socket.io**.
 
-- 🔭 Currently building **scalable web applications** with **Java & Spring Boot**
-- 🧩 Actively solving **Data Structures & Algorithms** problems in Java
-- 📚 Pursuing **MCA** while sharpening real-world backend development skills
-- 🎯 Aspiring to become a **Software Engineer** at a product-based company
-- 🌱 Growing every day — one commit, one concept at a time
+`TypeScript` `Redis` `PostgreSQL` `Socket.io` · [Live demo](https://shieldgate-psi.vercel.app/)
 
-<br clear="right"/>
+</td>
+<td width="50%" valign="top">
 
----
+### 🛠️ [QuickFix](https://github.com/Ravi-Paghadiyal/quickfix-backend)
+**Home-service booking platform** connecting customers with service providers. JWT auth, Spring Boot REST API, React frontend.
 
-## ⚙️ Tech Stack
+`Java` `Spring Boot` `JWT` `MySQL` `React` · [Live demo](https://quickfix-ui.vercel.app)
 
-<div align="center">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### 🔹 Languages & Backend
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![JPA](https://img.shields.io/badge/JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-005571?style=for-the-badge&logo=fastapi&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+### 📅 [Attendly](https://github.com/Ravi-Paghadiyal/Attendly)
+Mobile-first app for our college attendance portal with a **BFF cookie proxy** and a **75% attendance simulator**.
 
-### 🔹 Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+`Next.js` `TypeScript` `Tailwind` · [Live demo](https://attendly-gu.vercel.app)
 
-### 🔹 Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+</td>
+<td width="50%" valign="top">
 
-</div>
+### 🤖 [PracticalGen AI](https://github.com/Ravi-Paghadiyal/PracticalGenAi)
+Upload a lab question sheet, get code from **Gemini**, edit it and export a formatted **Word practical file**.
 
----
+`JavaScript` `Gemini API` · [Live demo](https://practical-gu.vercel.app)
 
-## 🚀 Currently Learning
+</td>
+</tr>
+</table>
 
-<div align="center">
+## 🧰 Tech stack
 
-![Microservices](https://img.shields.io/badge/Microservices-2496ED?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![System Design](https://img.shields.io/badge/System%20Design-4B32C3?style=for-the-badge&logo=architecture&logoColor=white)
-![DSA](https://img.shields.io/badge/DSA-000000?style=for-the-badge&logo=leetcode&logoColor=yellow)
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,postgres,redis,react,nextjs,ts,js,tailwind,docker,git,postman&theme=dark" alt="tech stack"/>
 
-</div>
+## 📊 GitHub stats
 
-### 📍 Learning Roadmap
+<img src="https://github-readme-stats.vercel.app/api?username=Ravi-Paghadiyal&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats"/>
 
-```
-✅ Java Core + OOPs
-✅ Spring Boot + Spring Security + Hibernate/JPA
-✅ REST API Development
-✅ React.js + Tailwind/Bootstrap
-🔄 Microservices Architecture        [In Progress]
-🔄 Docker & Containerization         [In Progress]
-🔄 AWS Cloud Fundamentals            [In Progress]
-🔄 System Design (LLD/HLD)           [In Progress]
-🔄 Advanced DSA & Problem Solving    [In Progress]
-⏳ Kubernetes                        [Planned]
-⏳ CI/CD Pipelines                   [Planned]
-```
+## 🤝 Connect
 
----
-
-## 🏆 Featured Projects
-
-| 🔗 | Project | Description |
-|---|---|---|
-| 🛠️ | **QuickFix** | A home service booking platform built using **React.js, Spring Boot, JWT, MySQL, and Tailwind CSS** that connects customers with trusted service providers. |
-| ☕ | **Soul Coffee** | A modern **Restaurant & Café Management System** developed with **Spring Boot, Spring Security, JWT, MySQL, and React.js**, featuring online ordering, reservations, payment integration, and admin dashboard. |
-| 📚 | **DSA Series** | A structured collection of **Data Structures & Algorithms** solutions in Java with explanations and optimized approaches. |
-| ☕ | **Java OOP Fundamentals** | Comprehensive Java OOP examples covering **Classes, Objects, Inheritance, Polymorphism, Abstraction, Encapsulation, Interfaces, and Exception Handling**. |
-| 🗄️ | **SQL Plus Guide** | A complete SQL reference including **DDL, DML, DCL, TCL, Joins, Views, Functions, Stored Procedures, and Triggers** with practical examples. |
-| 🌸 | **Flower Website** | A responsive flower shop website built with **HTML, CSS, JavaScript, and Bootstrap**, showcasing elegant UI design and responsive layouts. |
-
-
----
-
-## 🎯 Achievements
-
-<div align="center">
-
-![Badge1](https://img.shields.io/badge/Solved-100%2B%20DSA%20Problems-brightgreen?style=for-the-badge&logo=leetcode)
-![Badge2](https://img.shields.io/badge/Built-5%2B%20Full%20Stack%20Projects-blue?style=for-the-badge&logo=github)
-![Badge3](https://img.shields.io/badge/Pursuing-MCA%20Degree-purple?style=for-the-badge&logo=googlescholar)
-![Badge4](https://img.shields.io/badge/Focus-Backend%20Development-orange?style=for-the-badge&logo=spring)
-
-</div>
-
----
-
-## 💬 Quote of the Day
-
-<div align="center">
-
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-</div>
-
-## 🎲 Random Dev Quote
-
-<div align="center">
-
-![Random Quote](https://quotes-github-readme.vercel.app/api?type=vertical&theme=radical)
-
-</div>
-
----
-
-## ⚡ Fun Facts
-
-- 🧩 I enjoy debugging as much as I enjoy building — every bug is a puzzle
-- ☕ Backend logic feels like solving a DSA problem — clean, efficient, and satisfying
-- 🌙 Some of my best code is written during late-night deep work sessions
-- 📖 I believe in **"Learn → Build → Break → Fix → Repeat"**
-- 🚀 My long-term goal: architect systems that scale to millions of users
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/gist/DAlperin/153d3ad0a91d76409bd7f4ba7d64a8ab/raw/a3ae4085e2a6e50f52b7cb54889d0a4a11c4b3ca/dev.gif" width="400"/>
-</div>
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ravi-fullstack-java/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ravipaghadiyal@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://Ravi-Paghadiyal.dev)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ravi-Paghadiyal)
-
-
-</div>
-
----
-
-<div align="center">
-
-### 💡 "Code is like humor. When you have to explain it, it's bad." — Cory House
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=gradient&customColorList=6,11,20&section=footer&animation=twinkling" width="100%"/>
-
-**Thanks for visiting my profile! Feel free to explore my repositories ⭐**
-<!-- updated -->
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ravi-paghadiyal-1990aa294)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ravipaghadiyal@gmail.com)
