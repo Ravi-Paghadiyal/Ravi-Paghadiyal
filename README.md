@@ -1,69 +1,71 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0d1117,50:1f6feb,100:a371f7&text=Ravi%20Paghadiyal&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Java%20Full%20Stack%20Developer%20%C2%B7%20MCA%20Student&descAlignY=58&descSize=18" width="100%" alt="Ravi Paghadiyal"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:0d1117,50:1f6feb,100:a371f7&text=Ravi%20Paghadiyal&fontSize=62&fontColor=ffffff&fontAlignY=40&animation=twinkling&desc=backend%20developer%20%C2%B7%20java%20%C2%B7%20spring%20boot&descSize=20&descAlignY=62&stroke=58a6ff&strokeWidth=1" width="100%" alt="Ravi Paghadiyal"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=800&color=58A6FF&center=true&vCenter=true&width=700&lines=I+build+backends+that+don't+fall+over.;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+Redis+%E2%80%A2+React;MCA+%40+Gujarat+University;Open+to+SDE+%2F+backend+roles+%F0%9F%9A%80" alt="typing"/>
+
+<a href="https://www.linkedin.com/in/ravi-paghadiyal-1990aa294"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:ravipaghadiyal@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<img src="https://komarev.com/ghpvc/?username=Ravi-Paghadiyal&label=VIEWS&color=a371f7&style=for-the-badge"/>
 
 </div>
 
-## 👋 About me
+<br/>
 
-I'm a **Java + Spring Boot backend developer** from Ahmedabad, doing my MCA at Gujarat University.
-I like building the part of an app nobody sees: APIs, auth, databases and the things that keep working under load.
+```bash
+ravi@github:~$ neofetch
+```
 
-- 🛡️ Built an API gateway with **Redis + Lua rate limiting**
-- 🧩 Solving **DSA in Java** regularly
-- 🔄 Learning **Microservices, Docker, AWS and System Design**
-- 🎯 Open to **internships and SDE / backend roles**
+```yaml
+  name      : Ravi Paghadiyal
+  role      : Java Full Stack Developer
+  study     : MCA @ Gujarat University
+  location  : Ahmedabad, India
+  ─────────────────────────────────────────────
+  backend   : Java · Spring Boot · Spring Security · JPA
+  frontend  : React · Next.js · TypeScript · Tailwind
+  data      : MySQL · PostgreSQL · Redis
+  learning  : Microservices · Docker · AWS · System Design
+  ─────────────────────────────────────────────
+  status    : open to internships & SDE roles
+```
 
-## 🚀 Projects
+## ⚡ Tech stack
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,postgres,redis,react,nextjs,ts,js,tailwind,docker,git,postman&perline=7&theme=dark" alt="tech stack"/>
+</div>
 
-### 🛡️ [ShieldGate](https://github.com/Ravi-Paghadiyal/ShieldGate)
-Multi-tenant **API rate-limiter gateway** and reverse proxy. Atomic limits in **Redis via Lua**, routes in PostgreSQL (Prisma), live traffic on a React dashboard over **Socket.io**.
+## 🚀 Featured projects
 
-`TypeScript` `Redis` `PostgreSQL` `Socket.io` · [Live demo](https://shieldgate-psi.vercel.app/)
+<div align="center">
 
-</td>
-<td width="50%" valign="top">
+<a href="https://github.com/Ravi-Paghadiyal/ShieldGate"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ravi-Paghadiyal&repo=ShieldGate&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7" width="49%"/></a>
+<a href="https://github.com/Ravi-Paghadiyal/quickfix-backend"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ravi-Paghadiyal&repo=quickfix-backend&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7" width="49%"/></a>
+<a href="https://github.com/Ravi-Paghadiyal/Attendly"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ravi-Paghadiyal&repo=Attendly&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7" width="49%"/></a>
+<a href="https://github.com/Ravi-Paghadiyal/PracticalGenAi"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ravi-Paghadiyal&repo=PracticalGenAi&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7" width="49%"/></a>
 
-### 🛠️ [QuickFix](https://github.com/Ravi-Paghadiyal/quickfix-backend)
-**Home-service booking platform** connecting customers with service providers. JWT auth, Spring Boot REST API, React frontend.
+</div>
 
-`Java` `Spring Boot` `JWT` `MySQL` `React` · [Live demo](https://quickfix-ui.vercel.app)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📅 [Attendly](https://github.com/Ravi-Paghadiyal/Attendly)
-Mobile-first app for our college attendance portal with a **BFF cookie proxy** and a **75% attendance simulator**.
-
-`Next.js` `TypeScript` `Tailwind` · [Live demo](https://attendly-gu.vercel.app)
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 [PracticalGen AI](https://github.com/Ravi-Paghadiyal/PracticalGenAi)
-Upload a lab question sheet, get code from **Gemini**, edit it and export a formatted **Word practical file**.
-
-`JavaScript` `Gemini API` · [Live demo](https://practical-gu.vercel.app)
-
-</td>
-</tr>
-</table>
-
-## 🧰 Tech stack
-
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,postgres,redis,react,nextjs,ts,js,tailwind,docker,git,postman&theme=dark" alt="tech stack"/>
+<div align="center">
+  <b>▶ Live:</b>
+  <a href="https://shieldgate-psi.vercel.app/">ShieldGate</a> ·
+  <a href="https://quickfix-ui.vercel.app">QuickFix</a> ·
+  <a href="https://attendly-gu.vercel.app">Attendly</a> ·
+  <a href="https://practical-gu.vercel.app">PracticalGen AI</a>
+</div>
 
 ## 📊 GitHub stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=Ravi-Paghadiyal&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats"/>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Ravi-Paghadiyal&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ravi-Paghadiyal&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff" height="170"/>
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=Ravi-Paghadiyal&theme=tokyonight&hide_border=true&background=0d1117&ring=a371f7&fire=f78166&currStreakLabel=58a6ff" width="70%"/>
+</div>
 
-## 🤝 Connect
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Ravi-Paghadiyal/Ravi-Paghadiyal/output/github-snake-dark.svg" width="100%" alt="contribution snake"/>
+</div>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ravi-paghadiyal-1990aa294)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ravipaghadiyal@gmail.com)
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:a371f7,50:1f6feb,100:0d1117&section=footer" width="100%"/>
